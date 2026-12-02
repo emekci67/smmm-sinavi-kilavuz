@@ -38,7 +38,7 @@
 
 <div class="kutu icindekiler">
   <div><a href="#kurulum-android">1. Android'e kurulum</a></div>
-  <div><a href="#kurulum-iphone">2. iPhone'a kurulum</a></div>
+  <div><a href="#kurulum-iphone">2. iPhone / iPad’e kurulum</a></div>
   <div><a href="#etkinlestirme">3. Etkinleştirme (lisans kodu)</a></div>
   <div><a href="#ana-sayfa">4. Ana Sayfa</a></div>
   <div><a href="#uniteler">5. Üniteler: konu, tekrar, sorular</a></div>
@@ -58,21 +58,22 @@
 </ol>
 <div class="uyari"><b>Güncelleme:</b> Yeni sürüm gönderildiğinde eski uygulamayı <u>silmeden</u> yeni APK’yı aynı şekilde kurun. Böylece ilerlemeniz ve etkinleştirmeniz korunur.</div>
 
-<h2 id="kurulum-iphone">2. iPhone’a kurulum</h2>
-<p>iPhone uygulaması Apple’ın resmî dağıtım kanalı üzerinden kurulur; dosya ile kurulum yapılamaz. iOS 15 veya daha yeni bir sürüm gerekir.</p>
-<h3>App Store’dan kurulum (uygulama mağazada yayındaysa)</h3>
+<h2 id="kurulum-iphone">2. iPhone / iPad’e kurulum</h2>
+<p>iPhone sürümü App Store’dan değil, <b>Safari</b> üzerinden ana ekrana eklenerek kurulur; ücretsizdir ve uygulama gibi tam ekran açılır. İnternetsiz de çalışır.</p>
 <ol>
-  <li>Size gönderilen App Store bağlantısına dokunun ya da App Store’da <b>SMMM Sınavı</b> diye aratın.</li>
-  <li><span class="tus">Al</span> / bulut simgesine dokunup Face ID veya Apple ID parolanızla onaylayın.</li>
+  <li>iPhone’da <b>Safari</b> ile şu adresi açın: <b><a href="https://emekci67.github.io/smmm/">emekci67.github.io/smmm</a></b> (Chrome vb. değil, Safari kullanın).</li>
+  <li>Sayfa açılınca alttaki <span class="tus">Paylaş</span> düğmesine (kare ve yukarı ok) dokunun.</li>
+  <li>Listeyi kaydırıp <span class="tus">Ana Ekrana Ekle</span> → <span class="tus">Ekle</span>’ye dokunun.</li>
+  <li>Ana ekranda beliren <b>SMMM Sınavı</b> simgesinden uygulamayı açın ve <a href="#etkinlestirme">etkinleştirme</a> adımına geçin.</li>
 </ol>
-<h3>TestFlight ile kurulum (size TestFlight bağlantısı gönderildiyse)</h3>
-<ol>
-  <li>App Store’dan Apple’ın ücretsiz <b>TestFlight</b> uygulamasını kurun.</li>
-  <li>Size gönderilen TestFlight davet bağlantısına iPhone’unuzdan dokunun.</li>
-  <li>TestFlight açılır; <span class="tus">Kabul Et</span> → <span class="tus">Yükle</span>’ye dokunun.</li>
-  <li>Uygulamayı ana ekrandaki <b>SMMM Sınavı</b> simgesinden açın.</li>
-</ol>
-<div class="uyari"><b>TestFlight sürümleri 90 gün geçerlidir.</b> Yeni sürüm yayımlandığında TestFlight size bildirim gönderir; <span class="tus">Güncelle</span>’ye dokunmanız yeterlidir. Uygulamayı silmeyin: ilerlemeniz ve etkinleştirmeniz güncellemede korunur. TestFlight’ta “otomatik güncelleme”yi açık tutmanızı öneririz.</div>
+<div class="uyari">
+  <b>Önemli:</b>
+  <ul>
+    <li>Etkinleştirmeyi <b>ana ekrandaki simgeden</b> açtığınız uygulamada yapın. Safari sekmesinde yapılan etkinleştirme ana ekrandaki uygulamaya geçmez.</li>
+    <li>Simgeyi ana ekrandan silerseniz ya da Ayarlar → Safari → <i>Geçmişi ve Web Sitesi Verilerini Temizle</i> yaparsanız etkinleştirme ve ilerleme silinir; yeni kod istemeniz gerekir.</li>
+    <li>İlk açılışta içerik indirilir (yaklaşık 10–15 MB); Wi-Fi’da açmanızı öneririz. Güncellemeler internete bağlıyken kendiliğinden gelir.</li>
+  </ul>
+</div>
 
 <h2 id="etkinlestirme">3. Etkinleştirme (lisans kodu)</h2>
 <p>Uygulama ilk açılışta <b>kilit ekranı</b> gösterir. Her kuruluma özel bir <b>cihaz kodu</b> üretilir (ör. <code>ABCDE-23456</code>). Etkinleştirme internetsiz çalışır; yalnızca kodu almak için WhatsApp kullanılır.</p>
@@ -165,8 +166,8 @@
 <p>Yeni kurulumda yeni bir cihaz kodu oluşur. Kilit ekranından tekrar <b>WhatsApp ile kod iste</b>’ye dokunup durumunuzu belirtin. İlerleme kayıtları telefona özeldir ve yeni telefona taşınmaz.</p>
 <h3>Bir lisansla iki cihaz kullanabilir miyim?</h3>
 <p>Her etkinleştirme kodu tek kuruluma bağlıdır. Ek cihaz için ayrıca kod istemeniz gerekir.</p>
-<h3>iPhone’da uygulama açılmıyor, “Bu beta sürümünün süresi doldu” diyor.</h3>
-<p>TestFlight’ı açıp güncel sürümü yükleyin. Güncel sürüm görünmüyorsa WhatsApp’tan bize yazın.</p>
+<h3>iPhone’da uygulama boş ekranda kalıyor.</h3>
+<p>İnternete bağlıyken uygulamayı kapatıp yeniden açın (ilk açılışta içerik indirilir). Sorun sürerse iOS’u güncelleyin ya da WhatsApp’tan bize yazın.</p>
 <h3>Android “Uygulama yüklenmedi” hatası veriyor.</h3>
 <p>Eski sürüm farklı bir imzayla kurulmuş olabilir. Bu durumda eski uygulamayı silip yenisini kurun ve yeni etkinleştirme kodu isteyin. Telefon belleğinizin yeterli olduğunu da kontrol edin.</p>
 <h3>Bir soruda hata buldum.</h3>
