@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMMM Sınavı Kullanım Kılavuzu</title>
+<style>
+  :root { --ana:#5b4bd6; --yumusak:#f1efff; --metin:#1f1d2b; --gri:#5d5a6e; --cizgi:#e3e0f0; --uyari:#fff4e0; --uyari-k:#b26a00; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#fff; color:var(--metin); font: 15px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 32px 20px 48px; }
+  header { background: linear-gradient(135deg,#d9d2ff,#ffd9ec 60%,#fff1c9); border-radius: 22px; padding: 28px 26px; margin-bottom: 26px; }
+  header h1 { margin:0 0 6px; font-size: 28px; }
+  header p { margin:0; color:var(--gri); }
+  h2 { font-size: 21px; margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--cizgi); color: var(--ana); break-after: avoid; }
+  h3 { font-size: 16.5px; margin: 20px 0 6px; break-after: avoid; }
+  ol, ul { padding-left: 22px; } li { margin: 3px 0; }
+  .kutu { background: var(--yumusak); border-radius: 14px; padding: 12px 16px; margin: 12px 0; break-inside: avoid; }
+  .uyari { background: var(--uyari); border-left: 4px solid var(--uyari-k); border-radius: 10px; padding: 10px 14px; margin: 12px 0; break-inside: avoid; }
+  .tus { display:inline-block; background:#fff; border:1px solid var(--cizgi); border-bottom-width:2px; border-radius:7px; padding:0 7px; font-weight:600; font-size: 14px; white-space: nowrap; }
+  table { width:100%; border-collapse: collapse; margin: 10px 0; font-size: 14.5px; break-inside: avoid; }
+  th, td { border: 1px solid var(--cizgi); padding: 7px 10px; text-align:left; vertical-align: top; }
+  th { background: var(--yumusak); }
+  .icindekiler { columns: 2; column-gap: 28px; }
+  .icindekiler a { color: var(--metin); text-decoration: none; }
+  footer { margin-top: 40px; color: var(--gri); font-size: 13px; text-align:center; }
+  @media print { main { padding-top: 0; } h2 { break-before: auto; } a { color: inherit; } }
+  @media (max-width: 560px) { .icindekiler { columns: 1; } header h1 { font-size: 23px; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>SMMM Sınavı — Kullanım Kılavuzu</h1>
+  <p>SMMM Yeterlilik ve Özel SMMM sınavlarına hazırlık uygulaması · Android ve iPhone</p>
+  <p style="margin-top:10px"><a href="SMMM-Sinavi-Kullanim-Kilavuzu.pdf" download style="color:#5b4bd6;font-weight:600">PDF olarak indir</a></p>
+</header>
+
+<div class="kutu icindekiler">
+  <div><a href="#kurulum-android">1. Android'e kurulum</a></div>
+  <div><a href="#kurulum-iphone">2. iPhone'a kurulum</a></div>
+  <div><a href="#etkinlestirme">3. Etkinleştirme (lisans kodu)</a></div>
+  <div><a href="#ana-sayfa">4. Ana Sayfa</a></div>
+  <div><a href="#uniteler">5. Üniteler: konu, tekrar, sorular</a></div>
+  <div><a href="#oyna">6. Oyna &amp; Öğren</a></div>
+  <div><a href="#calisma">7. Çalışma: deneme, yanlış defteri</a></div>
+  <div><a href="#ayarlar">8. Ayarlar ve sesli okuma</a></div>
+  <div><a href="#plan">9. Önerilen çalışma planı</a></div>
+  <div><a href="#sss">10. Sık sorulan sorular</a></div>
+</div>
+
+<h2 id="kurulum-android">1. Android telefona kurulum</h2>
+<ol>
+  <li>Size WhatsApp ile gönderilen <b>SMMMSinavi-arm64-v8a-release.apk</b> dosyasına dokunun. (Telefonunuz çok eskiyse <b>armeabi-v7a</b> sürümünü isteyin.)</li>
+  <li>“Bu kaynaktan yüklemeye izin verilsin mi?” sorusu gelirse <span class="tus">Ayarlar</span> → <span class="tus">Bu kaynağa izin ver</span>’i açıp geri dönün.</li>
+  <li><span class="tus">Yükle</span>’ye dokunun. Google Play Protect uyarı verirse <span class="tus">Yine de yükle</span>’yi seçin (uygulama Play Store dışından dağıtıldığı için bu uyarı normaldir).</li>
+  <li>Kurulum bitince <b>SMMM Sınavı</b> simgesiyle uygulamayı açın ve <a href="#etkinlestirme">etkinleştirme</a> adımına geçin.</li>
+</ol>
+<div class="uyari"><b>Güncelleme:</b> Yeni sürüm gönderildiğinde eski uygulamayı <u>silmeden</u> yeni APK’yı aynı şekilde kurun. Böylece ilerlemeniz ve etkinleştirmeniz korunur.</div>
+
+<h2 id="kurulum-iphone">2. iPhone’a kurulum</h2>
+<p>iPhone uygulaması Apple’ın resmî dağıtım kanalı üzerinden kurulur; dosya ile kurulum yapılamaz. iOS 15 veya daha yeni bir sürüm gerekir.</p>
+<h3>App Store’dan kurulum (uygulama mağazada yayındaysa)</h3>
+<ol>
+  <li>Size gönderilen App Store bağlantısına dokunun ya da App Store’da <b>SMMM Sınavı</b> diye aratın.</li>
+  <li><span class="tus">Al</span> / bulut simgesine dokunup Face ID veya Apple ID parolanızla onaylayın.</li>
+</ol>
+<h3>TestFlight ile kurulum (size TestFlight bağlantısı gönderildiyse)</h3>
+<ol>
+  <li>App Store’dan Apple’ın ücretsiz <b>TestFlight</b> uygulamasını kurun.</li>
+  <li>Size gönderilen TestFlight davet bağlantısına iPhone’unuzdan dokunun.</li>
+  <li>TestFlight açılır; <span class="tus">Kabul Et</span> → <span class="tus">Yükle</span>’ye dokunun.</li>
+  <li>Uygulamayı ana ekrandaki <b>SMMM Sınavı</b> simgesinden açın.</li>
+</ol>
+<div class="uyari"><b>TestFlight sürümleri 90 gün geçerlidir.</b> Yeni sürüm yayımlandığında TestFlight size bildirim gönderir; <span class="tus">Güncelle</span>’ye dokunmanız yeterlidir. Uygulamayı silmeyin: ilerlemeniz ve etkinleştirmeniz güncellemede korunur. TestFlight’ta “otomatik güncelleme”yi açık tutmanızı öneririz.</div>
+
+<h2 id="etkinlestirme">3. Etkinleştirme (lisans kodu)</h2>
+<p>Uygulama ilk açılışta <b>kilit ekranı</b> gösterir. Her kuruluma özel bir <b>cihaz kodu</b> üretilir (ör. <code>ABCDE-23456</code>). Etkinleştirme internetsiz çalışır; yalnızca kodu almak için WhatsApp kullanılır.</p>
+<ol>
+  <li>Kilit ekranında <span class="tus">WhatsApp ile kod iste</span>’ye dokunun. WhatsApp, cihaz kodunuzu içeren hazır bir mesajla açılır; mesajı gönderin.</li>
+  <li>Ödeme/onay sonrasında size bu cihaza özel bir <b>etkinleştirme kodu</b> gönderilir.</li>
+  <li>Gelen kodu kopyalayıp kilit ekranındaki <b>Etkinleştirme kodu</b> kutusuna yapıştırın ve <span class="tus">Etkinleştir</span>’e dokunun.</li>
+</ol>
+<div class="uyari">
+  <b>Önemli:</b> Etkinleştirme kodu yalnızca o kurulumda çalışır.
+  <ul>
+    <li>Uygulamayı <b>silip yeniden kurarsanız</b>, uygulama verilerini temizlerseniz veya telefon değiştirirseniz yeni bir cihaz kodu oluşur ve yeni etkinleştirme kodu istemeniz gerekir.</li>
+    <li>Başka bir telefona gönderilen kod sizin telefonunuzda çalışmaz.</li>
+    <li>“Kod bu cihaz için geçerli değil” uyarısı alırsanız kodu eksiksiz yapıştırdığınızdan ve doğru cihaz kodunu ilettiğinizden emin olun.</li>
+  </ul>
+</div>
+
+<h2 id="ana-sayfa">4. Ana Sayfa</h2>
+<p>Alttaki menüde beş sekme vardır: <span class="tus">Ana Sayfa</span> <span class="tus">Üniteler</span> <span class="tus">Oyna</span> <span class="tus">Çalışma</span> <span class="tus">Ayarlar</span>. Sayfayı aşağı kaydırdığınızda menü gizlenir, yukarı kaydırınca geri gelir.</p>
+<ul>
+  <li><b>Arama kutusu:</b> kavram, hesap kodu veya kanun maddesi yazın (en az 3 harf). Tüm konu anlatımı, tekrar notları ve sorular içinde arar.</li>
+  <li><b>Günün Kartı:</b> her gün yeni bir hafıza kartı.</li>
+  <li><b>Kaldığın yer:</b> son çalıştığınız üniteye tek dokunuşla döner.</li>
+  <li><b>Güncel Düzenleme:</b> sınavı ilgilendiren son mevzuat değişiklikleri; resmî metni <span class="tus">Resmi metni aç (gov.tr)</span> ile açabilirsiniz.</li>
+  <li><b>Dersler ve kısayollar:</b> her dersin ilerleme yüzdesi; Bilgi Kartları, Bilgi Yarışması, Deneme Sınavı, Yanlış Defteri ve İşaretlilerim kısayolları.</li>
+</ul>
+
+<h2 id="uniteler">5. Üniteler: konu anlatımı, hızlı tekrar, sorular</h2>
+<p><span class="tus">Üniteler</span> sekmesinde SMMM Yeterlilik sınavının 8 dersi ve <b>Özel SMMM</b> rehberi yer alır. Bir derse dokunduğunuzda dört bölüm görürsünüz:</p>
+<table>
+  <tr><th>Bölüm</th><th>Ne işe yarar?</th></tr>
+  <tr><td><b>Konu</b></td><td>Ünite ünite ayrıntılı konu anlatımı. Her bölümde Bölüm Özeti, Sınav Notu ve Sık Yapılan Hatalar kutuları bulunur.</td></tr>
+  <tr><td><b>Hızlı Tekrar</b></td><td>Tek bakışta bölüm özeti, “Sınavda nasıl soruluyor?”, hafıza kartları, çeldiriciler ve sınav öncesi kontrol listesi. Ek kaynaklarda “Ayrıntılı hızlı tekrar” da açılabilir.</td></tr>
+  <tr><td><b>Soru Bankası</b></td><td>Ünite soruları; “Karışık 20 soru”, “Tüm sorular” ve “Yanlışlarım” seçenekleri.</td></tr>
+  <tr><td><b>Deneme</b></td><td>Dersin süreli deneme sınavları (soru sayısı ve süresi kartta yazar).</td></tr>
+</table>
+<h3>Ünite sayfasında</h3>
+<ul>
+  <li>Üstteki sekmelerle <b>Konu Anlatımı / Hızlı Tekrar / Sorular</b> arasında geçin; sayfa sonundaki düğmelerle önceki/sonraki üniteye gidin.</li>
+  <li><b>Dinle</b> (hoparlör) simgesi metni Türkçe sesle okur — internet gerekmez.</li>
+  <li>Kontrol listesindeki maddeleri işaretleyerek eksiklerinizi takip edin.</li>
+</ul>
+<h3>Soru çözerken</h3>
+<ul>
+  <li>Bir şıkka dokunun; doğru cevap ve çözüm hemen gösterilir. Yanlış yaptığınız sorular otomatik olarak <b>Yanlış Defteri</b>’ne eklenir.</li>
+  <li>Sağ üstteki <b>İşaretle</b> (yer imi) ile soruyu sonra bakmak üzere saklayın.</li>
+  <li>Üstteki soru numaralarıyla istediğiniz soruya atlayabilirsiniz.</li>
+</ul>
+
+<h2 id="oyna">6. Oyna &amp; Öğren</h2>
+<table>
+  <tr><th>Oyun</th><th>Nasıl oynanır?</th></tr>
+  <tr><td><b>Bilgi Kartları</b></td><td>Kartın önündeki soruyu okuyun, dokunarak yanıtı görün. Biliyorsanız <span class="tus">Bildim</span> (sağa kaydır), bilmiyorsanız <span class="tus">Tekrar et</span> (sola kaydır). Kartlar Leitner kutu sistemiyle tekrar edilir: bilmediğiniz kartlar daha sık karşınıza çıkar.</td></tr>
+  <tr><td><b>Bilgi Yarışması</b></td><td>3 can, süre ve seri puanı. Ders seçip başlayın; rekorunuz saklanır.</td></tr>
+  <tr><td><b>Doğru mu, Yanlış mı?</b></td><td>60 saniyelik turda ifadelerin doğru mu yanlış mı olduğunu hızla işaretleyin.</td></tr>
+</table>
+
+<h2 id="calisma">7. Çalışma: deneme sınavı, yanlış defteri, işaretliler</h2>
+<ul>
+  <li><b>Süreli deneme sınavı:</b> ders ve soru sayısını seçin; soru başına 2 dakika süre verilir. <span class="tus">… soruluk denemeyi başlat</span>’a dokunun.</li>
+  <li><b>Hazır deneme sınavları:</b> derslere ait tam denemeler ve karma deneme (20 soru / 45 dk).</li>
+  <li>Deneme sırasında <span class="tus">Bitir</span> ile sınavı bitirip sonucunuzu görürsünüz. Bitirmeden çıkarsanız cevaplar kaydedilmez.</li>
+  <li><b>Yanlış Defteri:</b> yanlış yaptığınız tüm sorular. Doğru çözdükçe listeden düşer.</li>
+  <li><b>İşaretlilerim:</b> yer imi koyduğunuz sorular.</li>
+</ul>
+
+<h2 id="ayarlar">8. Ayarlar ve sesli okuma</h2>
+<ul>
+  <li><b>Tema:</b> Sistem / Açık / Koyu.</li>
+  <li><b>Yazı boyutu:</b> metinleri büyütüp küçültün.</li>
+  <li><b>Sesli okuma hızı:</b> okuma hızını ayarlayın.</li>
+  <li><b>İlerlemeyi sıfırla:</b> tüm ilerleme, yanlış defteri ve işaretler silinir (etkinleştirme silinmez). Bu işlem geri alınamaz.</li>
+  <li><b>Hakkında:</b> sürüm ve içerik kaynak bilgisi.</li>
+</ul>
+<div class="kutu"><b>Sesli okuma duyulmuyorsa:</b> telefonun ses düzeyini açın. Android’de Ayarlar → Metin okuma (TTS) bölümünden <b>Türkçe</b> ses paketinin yüklü olduğunu kontrol edin. iPhone’da Ayarlar → Erişilebilirlik → Sözlü İçerik → Sesler → Türkçe’den bir ses indirebilirsiniz.</div>
+
+<h2 id="plan">9. Önerilen çalışma planı</h2>
+<ol>
+  <li><b>Konu</b> sekmesinden üniteyi okuyun (gerekirse dinleyin).</li>
+  <li>Aynı gün <b>Hızlı Tekrar</b> ve hafıza kartlarıyla pekiştirin.</li>
+  <li>Ertesi gün <b>Soru Bankası</b>’ndan “Karışık 20 soru” çözün.</li>
+  <li>Hafta sonu dersin <b>Deneme</b> sınavına girin, ardından <b>Yanlış Defteri</b>’ni temizleyin.</li>
+  <li>Her gün 10 dakika <b>Bilgi Kartları</b> ile tekrar yapın. Sınava 3–4 hafta kala Hızlı Tekrar sekmesindeki “Sınava 3–4 hafta kala” önerilerini izleyin.</li>
+</ol>
+
+<h2 id="sss">10. Sık sorulan sorular</h2>
+<h3>İnternet gerekiyor mu?</h3>
+<p>Hayır. Tüm içerik telefona kuruludur; yalnızca kod istemek (WhatsApp) ve resmî mevzuat bağlantılarını açmak için internet gerekir.</p>
+<h3>Telefonumu değiştirdim / uygulamayı silip yeniden kurdum.</h3>
+<p>Yeni kurulumda yeni bir cihaz kodu oluşur. Kilit ekranından tekrar <b>WhatsApp ile kod iste</b>’ye dokunup durumunuzu belirtin. İlerleme kayıtları telefona özeldir ve yeni telefona taşınmaz.</p>
+<h3>Bir lisansla iki cihaz kullanabilir miyim?</h3>
+<p>Her etkinleştirme kodu tek kuruluma bağlıdır. Ek cihaz için ayrıca kod istemeniz gerekir.</p>
+<h3>iPhone’da uygulama açılmıyor, “Bu beta sürümünün süresi doldu” diyor.</h3>
+<p>TestFlight’ı açıp güncel sürümü yükleyin. Güncel sürüm görünmüyorsa WhatsApp’tan bize yazın.</p>
+<h3>Android “Uygulama yüklenmedi” hatası veriyor.</h3>
+<p>Eski sürüm farklı bir imzayla kurulmuş olabilir. Bu durumda eski uygulamayı silip yenisini kurun ve yeni etkinleştirme kodu isteyin. Telefon belleğinizin yeterli olduğunu da kontrol edin.</p>
+<h3>Bir soruda hata buldum.</h3>
+<p>Sorunun numarasını ve dersini WhatsApp’tan iletin; bir sonraki sürümde düzeltilir.</p>
+
+<footer>SMMM Sınavı · Destek ve etkinleştirme: WhatsApp +90 505 317 99 19</footer>
+</main>
+</body>
+</html>
